@@ -25,7 +25,7 @@ const router = createBrowserRouter([
       {
         index: true,
         element: <Home />,
-       
+
         loader: () => fetch("https://library-management-system-server-cyan.vercel.app/books"),
       },
       {

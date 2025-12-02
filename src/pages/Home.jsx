@@ -15,9 +15,9 @@ const Home = () => {
       <TabCategories books={books} />
       <FAQ></FAQ>
       <UserTestimonials></UserTestimonials>
-      
-     
-      
+
+
+
     </div>
   );
 };
